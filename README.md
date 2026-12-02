@@ -1,46 +1,32 @@
 # 금융거래조회서 주소 확인 프로그램
 
-## 셸 종료 후에도 실행하기 (systemd)
+엑셀에서 복사한 금융기관명과 발송 주소를 행별로 검증하는 Streamlit 앱입니다. 먼저 같은 금융기관의 지점 주소와 비교하고, DB에서 판단하기 어려운 행은 웹 검색 결과와 출처를 보여줍니다.
 
-Docker 없이 기존 Python 가상환경을 사용하는 Linux 서비스 설정은
-`deploy/address-check.service`에 있습니다. 현재 서버의 사용자(`azureuser`)와
-프로젝트 경로를 기준으로 작성했습니다. 다른 서버로 옮길 때는 `User`,
-`WorkingDirectory`, `ExecStart`를 수정하세요.
+## 1. 기준 데이터 구축
 
-프로젝트의 `.venv`, `.env`, `financial_json_dir` 및 기존 PostgreSQL을 그대로
-사용합니다. 이 설정은 DB를 설치하거나 관리하지 않으므로 서버 재부팅 시
-PostgreSQL도 자동으로 시작되도록 구성되어 있어야 합니다.
+주소 검증에 사용할 지점 목록을 미리 PostgreSQL에 적재합니다.
 
-현재 수동으로 실행 중인 Streamlit이 있다면 해당 터미널에서 `Ctrl+C`로
-종료하고 아래 명령을 프로젝트 디렉터리에서 실행하세요. 두 프로세스가
-동시에 8501 포트를 사용할 수 없습니다.
+| 단계 | 처리 내용 | 관련 파일 |
+| --- | --- | --- |
+| 수집 | 은행연합회와 금융결제원에서 기관별 지점명과 주소를 수집합니다. 금융결제원 수집 시 은행연합회 데이터에 있는 기관 코드는 제외합니다. | `bank_crawler.py`, `kftc_crawler.py` |
+| 기관 식별 | 기관명과 별칭을 기준 코드에 연결합니다. ‘저축은행’으로 묶인 데이터는 지점명에서 은행명을 추출해 개별 코드로 구분합니다. | `bank_connection.py`, `savings_code.py` |
+| 통합 및 적재 | 정제한 지점 데이터를 `all_jsonfile.json`으로 합쳐 PostgreSQL의 `FINANCIAL_BRANCHES` 테이블에 적재합니다. | `make_one_json_file.py`, `json_to_sql.py` |
 
-```bash
-sudo install -m 644 deploy/address-check.service /etc/systemd/system/address-check.service
-sudo systemctl daemon-reload
-sudo systemctl enable --now address-check.service
-```
+## 2. 입력 주소 검증
 
-서비스는 셸이나 SSH 연결을 종료해도 실행됩니다. 프로세스가 종료되면
-5초 후 재시작하고, 서버 재부팅 후에도 자동으로 시작합니다.
-`systemctl stop`으로 직접 중지하면 즉시 재시작하지 않습니다.
+1. 사용자가 엑셀의 **금융기관명 · 주소** 두 열을 붙여 넣습니다. 앱은 필수값이 비어 있는 행을 표시하고 나머지 행을 검증합니다.
+2. `rapidfuzz_file.py`가 별칭 사전(`company_alias.json`)으로 기관 코드를 찾고, 해당 기관의 지점 주소만 DB에서 조회합니다.
+3. 행정구역 표기와 공백을 정리한 뒤 RapidFuzz의 `fuzz.ratio`로 입력 주소와 각 후보를 비교합니다. 주소 점수가 가장 높은 후보를 기준으로 아래와 같이 처리합니다.
 
-```bash
-# 실행 상태와 최근 로그
-sudo systemctl status address-check.service --no-pager
-sudo journalctl -u address-check.service -n 100 --no-pager
+| DB 비교 결과 | 화면 표시 및 후속 처리 |
+| --- | --- |
+| 90점 이상 | **일치** · 입력 주소와 DB 주소를 함께 표시합니다. |
+| 85점 이상 90점 미만 | **주소 검토 필요** · 담당자가 두 주소를 비교합니다. |
+| 85점 미만 또는 DB 후보 없음 | **AI 웹 검색** · 입력한 금융기관명과 주소로 추가 검색을 요청합니다. |
 
-# 웹서버 응답 확인 (DB 조회 기능은 별도 확인 필요)
-curl --fail http://127.0.0.1:8501/_stcore/health
+## 3. AI 웹 검색과 결과 확인
 
-# 코드 수정 후 재시작
-sudo systemctl restart address-check.service
+`openai_test.py`는 OpenAI Responses API의 `web_search`를 사용합니다. 프롬프트는 동일 주소를 먼저 찾고, 없으면 같은 도로나 읍·면·동에서 해당 기관의 영업점 후보를 찾도록 합니다. 층·호수·건물명은 한 원문에서 확인한 정보만 사용하도록 합니다.
 
-# 중지 / 부팅 시 자동 실행도 해제
-sudo systemctl stop address-check.service
-sudo systemctl disable address-check.service
-```
-
-접속 주소와 방화벽 설정은 기존과 동일합니다. 서비스 등록은 외부 접속
-장애를 해결하는 설정과는 별개입니다.
+검색 결과는 해당 입력 행 아래에 표시합니다. 담당자는 **주소와 출처 URL**을 열어 확인할 수 있습니다. 주소가 충돌해 최신 정보를 가릴 수 없으면 **별도 검색 필요**와 기관의 주소 안내 페이지를 제시하도록 합니다.
 
