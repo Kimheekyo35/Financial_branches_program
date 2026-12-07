@@ -1,0 +1,145 @@
+[
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "HK저축은행",
+        "branch_code": "2210571",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 14층",
+        "call_number": "02 -1566-0900",
+        "fax_number": "02 -319 -0672",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "SC은행",
+        "branch_code": "2210500",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 14층",
+        "call_number": "02 -1566-0900",
+        "fax_number": "02 -319 -0672",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "강남금융센터",
+        "branch_code": "2210636",
+        "address_code": "06194",
+        "address": "서울특별시 강남구 테헤란로 424 (대치동) 2층",
+        "call_number": "02 -3779-3500",
+        "fax_number": "02 -3779-3210",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "광주은행",
+        "branch_code": "2210526",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 14층",
+        "call_number": "02 -1566-0900",
+        "fax_number": "02 -319 -0672",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "국민은행",
+        "branch_code": "2210513",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 14층",
+        "call_number": "02 -1566-0900",
+        "fax_number": "02 -319 -0672",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "농협은행",
+        "branch_code": "2210539",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 14층",
+        "call_number": "02 -1566-0900",
+        "fax_number": "02 -319 -0672",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "부산",
+        "branch_code": "2210199",
+        "address_code": "47244",
+        "address": "부산광역시 부산진구 중앙대로 770 (부전동) 고촌빌딩 5층",
+        "call_number": "051 -894 -1900",
+        "fax_number": "051 -894 -1957",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "분당",
+        "branch_code": "2210623",
+        "address_code": "13591",
+        "address": "경기도 성남시 분당구 황새울로 358 (서현동) 2층",
+        "call_number": "031 -602 -8500",
+        "fax_number": "031 -8016-9580",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "스마트365",
+        "branch_code": "2213659",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 14층",
+        "call_number": "02 -1566-0900",
+        "fax_number": "02 -319 -0672",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "영업부",
+        "branch_code": "2210607",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 14층",
+        "call_number": "02 -3779-3300",
+        "fax_number": "02 -6357-7017",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "외환은행",
+        "branch_code": "2210597",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 14층",
+        "call_number": "02 -1566-0900",
+        "fax_number": "02 -319 -0672",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "제일선물",
+        "branch_code": "2210584",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 14층",
+        "call_number": "02 -1566-0900",
+        "fax_number": "02 -319 -0672",
+        "separate": "정상",
+        "bank_code": "221"
+    },
+    {
+        "bank_name": "상상인증권",
+        "branch_name": "한미은행",
+        "branch_code": "2210542",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 14층",
+        "call_number": "02 -1566-0900",
+        "fax_number": "02 -319 -0672",
+        "separate": "정상",
+        "bank_code": "221"
+    }
+]

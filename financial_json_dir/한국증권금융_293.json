@@ -1,0 +1,90 @@
+[
+    {
+        "bank_name": "한국증권금융",
+        "branch_name": "강남센터",
+        "branch_code": "2931041",
+        "address_code": "06621",
+        "address": "서울특별시 서초구 강남대로 373 (서초동) 5층",
+        "call_number": "02 -6934-0700",
+        "fax_number": "02 -6934-0799",
+        "separate": "정상",
+        "bank_code": "293"
+    },
+    {
+        "bank_name": "한국증권금융",
+        "branch_name": "본점",
+        "branch_code": "2931012",
+        "address_code": "07330",
+        "address": "서울특별시 영등포구 국제금융로8길 10 (여의도동) 한국증권금융",
+        "call_number": "02 -6908-0880",
+        "fax_number": "02 -3770-8791",
+        "separate": "정상",
+        "bank_code": "293"
+    },
+    {
+        "bank_name": "한국증권금융",
+        "branch_name": "영남센터(대구)",
+        "branch_code": "2931067",
+        "address_code": "42019",
+        "address": "대구광역시 수성구 달구벌대로 2397 (범어동), KB손해보험빌딩 14층",
+        "call_number": "053 -717 -0300",
+        "fax_number": "053 -717 -0399",
+        "separate": "정상",
+        "bank_code": "293"
+    },
+    {
+        "bank_name": "한국증권금융",
+        "branch_name": "영남센터(부산)",
+        "branch_code": "2931038",
+        "address_code": "48400",
+        "address": "부산광역시 남구 문현금융로 40 (문현동) 부산국제금융센터 9층",
+        "call_number": "051 -797 -5000",
+        "fax_number": "051 -797 -5099",
+        "separate": "정상",
+        "bank_code": "293"
+    },
+    {
+        "bank_name": "한국증권금융",
+        "branch_name": "총괄",
+        "branch_code": "2930000",
+        "address_code": "07330",
+        "address": "서울특별시 영등포구 국제금융로8길 10 한국증권금융",
+        "call_number": "02 -3770-8800",
+        "fax_number": "02 -3770-8874",
+        "separate": "정상",
+        "bank_code": "293"
+    },
+    {
+        "bank_name": "한국증권금융",
+        "branch_name": "충청호남센터(광주)",
+        "branch_code": "2931054",
+        "address_code": "61932",
+        "address": "광주광역시 서구 죽봉대로 52 (농성동) 10층",
+        "call_number": "062 -719 -5100",
+        "fax_number": "062 -719 -5199",
+        "separate": "정상",
+        "bank_code": "293"
+    },
+    {
+        "bank_name": "한국증권금융",
+        "branch_name": "충청호남센터(대전)",
+        "branch_code": "2931070",
+        "address_code": "35241",
+        "address": "대전광역시 서구 둔산중로 50 (둔산동) 파이낸스빌딩 10층",
+        "call_number": "042 -717 -3000",
+        "fax_number": "042 -717 -3099",
+        "separate": "정상",
+        "bank_code": "293"
+    },
+    {
+        "bank_name": "한국증권금융",
+        "branch_name": "한국증권금융 중부센터",
+        "branch_code": "2931096",
+        "address_code": "16508",
+        "address": "경기도 수원시 영통구 도청로 52 (이의동) 경기신용보증재단 본점 5층",
+        "call_number": "02 -6908-0820",
+        "fax_number": "02 -6908-0800",
+        "separate": "정상",
+        "bank_code": "293"
+    }
+]

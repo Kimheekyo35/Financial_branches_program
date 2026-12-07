@@ -1,0 +1,24 @@
+[
+    {
+        "bank_name": "HSBC",
+        "branch_name": "개인금융서울지점",
+        "branch_code": "0540052",
+        "address_code": "100161",
+        "address": "서울 중구 봉래동 1가 25번지 HSBC빌딩",
+        "call_number": "02 -2004-0107",
+        "fax_number": "02 -2004-0115",
+        "separate": "정상",
+        "bank_code": "054"
+    },
+    {
+        "bank_name": "HSBC",
+        "branch_name": "서울(지)",
+        "branch_code": "0540023",
+        "address_code": "100161",
+        "address": "서울시 중구 봉래동 1가 25번지 HSBC빌딩",
+        "call_number": "02 -2004-0000",
+        "fax_number": "02 -2004-0399",
+        "separate": "정상",
+        "bank_code": "054"
+    }
+]

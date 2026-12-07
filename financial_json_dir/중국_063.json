@@ -1,0 +1,46 @@
+[
+    {
+        "bank_name": "중국은행",
+        "branch_name": "구로지점",
+        "branch_code": "0630043",
+        "address_code": "07415",
+        "address": "서울 영등포구 도림로 135, 2층 (대림동, 건설스마트빌딩)",
+        "call_number": "02 -830 -2878",
+        "fax_number": "02 -830 -6066",
+        "separate": "정상",
+        "bank_code": "063"
+    },
+    {
+        "bank_name": "중국은행",
+        "branch_name": "대구지점",
+        "branch_code": "0630030",
+        "address_code": "41966",
+        "address": "대구 중구 달구벌대로 2058, 1층(남산동, ABL대구타워)",
+        "call_number": "053 -523 -2020",
+        "fax_number": "053 -523 -8861",
+        "separate": "정상",
+        "bank_code": "063"
+    },
+    {
+        "bank_name": "중국은행",
+        "branch_name": "서울지점",
+        "branch_code": "0630014",
+        "address_code": "03188",
+        "address": "서울 종로구 청게천로 41, 1층 중국은행 (서린동, 영풍빌딩)",
+        "call_number": "02 -399 -6699",
+        "fax_number": "02 -399 -0368",
+        "separate": "정상",
+        "bank_code": "063"
+    },
+    {
+        "bank_name": "중국은행",
+        "branch_name": "안산지점",
+        "branch_code": "0630027",
+        "address_code": "15392",
+        "address": "경기 안산시 단원구 원곡로 28,1-2층(원곡동,동양빌딩)",
+        "call_number": "031 -495 -3999",
+        "fax_number": "031 -495 -6407",
+        "separate": "정상",
+        "bank_code": "063"
+    }
+]

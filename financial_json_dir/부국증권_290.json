@@ -1,0 +1,90 @@
+[
+    {
+        "bank_name": "부국증권",
+        "branch_name": "강남",
+        "branch_code": "2900027",
+        "address_code": "135776",
+        "address": "서울 강남구 청담동 41-2,3,4 (금하빌딩 2층)",
+        "call_number": "02 -549 -6417",
+        "fax_number": "02 -549 -6439",
+        "separate": "정상",
+        "bank_code": "290"
+    },
+    {
+        "bank_name": "부국증권",
+        "branch_name": "고양",
+        "branch_code": "2900140",
+        "address_code": "412812",
+        "address": "경기 고양시 덕양구 주교동 614-5 명승세도나II 2층",
+        "call_number": "031 -966 -2020",
+        "fax_number": "031 -966 -3034",
+        "separate": "정상",
+        "bank_code": "290"
+    },
+    {
+        "bank_name": "부국증권",
+        "branch_name": "비-트레이드(국민)",
+        "branch_code": "2900331",
+        "address_code": "150995",
+        "address": "서울 영등포구 여의도동 34-2 (부국증권 14F)",
+        "call_number": "02 -368 -9222",
+        "fax_number": "02 -368 -9222",
+        "separate": "정상",
+        "bank_code": "290"
+    },
+    {
+        "bank_name": "부국증권",
+        "branch_name": "비-트레이드(우리)",
+        "branch_code": "2900328",
+        "address_code": "150995",
+        "address": "서울 영등포구 여의도동 34-2 (부국증권 14F)",
+        "call_number": "02 -368 -9200",
+        "fax_number": "02 -368 -9200",
+        "separate": "정상",
+        "bank_code": "290"
+    },
+    {
+        "bank_name": "부국증권",
+        "branch_name": "비-트레이드(제일)",
+        "branch_code": "2900302",
+        "address_code": "590995",
+        "address": "서울 영등포구 여의도동 34-2 (부국증권 14F)",
+        "call_number": "02 -368 -9200",
+        "fax_number": "02 -368 -9200",
+        "separate": "정상",
+        "bank_code": "290"
+    },
+    {
+        "bank_name": "부국증권",
+        "branch_name": "성남",
+        "branch_code": "2900072",
+        "address_code": "461160",
+        "address": "경기도 성남시 수정구 신흥동 6910 (성남파이낸스4F",
+        "call_number": "031 -757 -3777",
+        "fax_number": "031 -757 -3767",
+        "separate": "정상",
+        "bank_code": "290"
+    },
+    {
+        "bank_name": "부국증권",
+        "branch_name": "영업부",
+        "branch_code": "2900014",
+        "address_code": "150995",
+        "address": "서울시 영등포구 여의도동 34-2 부국증권",
+        "call_number": "02 -368 -9200",
+        "fax_number": "02 -780 -2109",
+        "separate": "정상",
+        "bank_code": "290"
+    },
+    {
+        "bank_name": "부국증권",
+        "branch_name": "중동",
+        "branch_code": "2900205",
+        "address_code": "420852",
+        "address": "경기도 부천시 길주로 221 씨티오피스 6층",
+        "call_number": "032 -324 -1133",
+        "fax_number": "032 -323 -9862",
+        "separate": "정상",
+        "bank_code": "290"
+    }
+]

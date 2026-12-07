@@ -1,0 +1,24 @@
+[
+    {
+        "bank_name": "DB손해보험",
+        "branch_name": "본점",
+        "branch_code": "4430074",
+        "address_code": "06194",
+        "address": "서울특별시 강남구 테헤란로 432 DB금융센터 11층",
+        "call_number": "02 -3011-3246",
+        "fax_number": "0505-181 -0021",
+        "separate": "정상",
+        "bank_code": "443"
+    },
+    {
+        "bank_name": "DB손해보험",
+        "branch_name": "융자부",
+        "branch_code": "4430016",
+        "address_code": "06194",
+        "address": "서울특별시 강남구 테헤란로 432 26층",
+        "call_number": "02 -3011-4750",
+        "fax_number": "0505-181 -0079",
+        "separate": "정상",
+        "bank_code": "443"
+    }
+]

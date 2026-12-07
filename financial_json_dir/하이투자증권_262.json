@@ -1,0 +1,189 @@
+[
+    {
+        "bank_name": "iM증권",
+        "branch_name": "Wholesale업무지원부",
+        "branch_code": "2620103",
+        "address_code": "07325",
+        "address": "서울시 영등포구 여의대로 66 하이투자증권빌딩 9층",
+        "call_number": "02 -2122-9457",
+        "fax_number": "02 -2122-9478",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "iM뱅크CYBER",
+        "branch_code": "2620433",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66",
+        "call_number": "02 -1588-7171",
+        "fax_number": "02 -2122-9360",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "강남WM센터",
+        "branch_code": "2620789",
+        "address_code": "06170",
+        "address": "서울특별시 강남구 영동대로 520 아이파크타워 6층",
+        "call_number": "02 -6206-6100",
+        "fax_number": "02 -6206-6190",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "국민CYBER",
+        "branch_code": "2620349",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66",
+        "call_number": "02 -1588-7171",
+        "fax_number": "02 -2122-9360",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "대구WM센터",
+        "branch_code": "2620637",
+        "address_code": "42123",
+        "address": "대구광역시 수성구 달구벌대로 2310 2층",
+        "call_number": "053 -230 -2100",
+        "fax_number": "053 -230 -2190",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "도곡WM센터",
+        "branch_code": "2620792",
+        "address_code": "06292",
+        "address": "서울특별시 강남구 남부순환로 2806 25층",
+        "call_number": "02 -6004-6100",
+        "fax_number": "02 -6004-6190",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "부산WM센터",
+        "branch_code": "2620255",
+        "address_code": "47708",
+        "address": "부산광역시 동래구 온천장로 121",
+        "call_number": "051 -969 -6100",
+        "fax_number": "051 -969 -6190",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "부산중앙WM센터",
+        "branch_code": "2620200",
+        "address_code": "47358",
+        "address": "부산광역시 부산진구 범일로 181 사학연금 부산센터 12층",
+        "call_number": "051 -922 -7900",
+        "fax_number": "051 -922 -7990",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "서울금융센터",
+        "branch_code": "2620019",
+        "address_code": "04521",
+        "address": "서울특별시 중구 남대문로 125 DGB금융센터 4F",
+        "call_number": "02 -6323-2100",
+        "fax_number": "02 -6323-2190",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "스마트",
+        "branch_code": "2620420",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66",
+        "call_number": "02 -1588-7171",
+        "fax_number": "02 -2122-9360",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "여의도WM센터",
+        "branch_code": "2620967",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 하이투자증권빌딩 4층",
+        "call_number": "02 -6450-2100",
+        "fax_number": "02 -6450-2190",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "우리CYBER",
+        "branch_code": "2620336",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66",
+        "call_number": "02 -1588-7171",
+        "fax_number": "02 -2122-9360",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "우체국CYBER",
+        "branch_code": "2620394",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66",
+        "call_number": "02 -1588-7171",
+        "fax_number": "02 -2122-9360",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "울산",
+        "branch_code": "2620608",
+        "address_code": "44705",
+        "address": "울산광역시 남구 삼산로 273 삼산타워 3층",
+        "call_number": "052 -920 -2100",
+        "fax_number": "052 -920 -2190",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "울산전하WM센터",
+        "branch_code": "2621018",
+        "address_code": "44031",
+        "address": "울산광역시 동구 명덕로 10 금융동 2층",
+        "call_number": "052 -902 -6100",
+        "fax_number": "052 -902 -6190",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "인천",
+        "branch_code": "2620831",
+        "address_code": "21574",
+        "address": "인천광역시 남동구 인하로507번길 1(우리은행빌딩 3층)",
+        "call_number": "032 -232 -2100",
+        "fax_number": "032 -232 -2190",
+        "separate": "정상",
+        "bank_code": "262"
+    },
+    {
+        "bank_name": "iM증권",
+        "branch_name": "창원WM센터",
+        "branch_code": "2620514",
+        "address_code": "51436",
+        "address": "경상남도 창원시 성산구 원이대로 591 1,2층",
+        "call_number": "055 -608 -8100",
+        "fax_number": "055 -608 -8190",
+        "separate": "정상",
+        "bank_code": "262"
+    }
+]

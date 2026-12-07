@@ -1,0 +1,178 @@
+[
+    {
+        "bank_name": "신영증권",
+        "branch_name": "APEX부산",
+        "branch_code": "2915915",
+        "address_code": "48117",
+        "address": "부산광역시 해운대구 달맞이길 143 6층 신영증권",
+        "call_number": "02 -2004-9000",
+        "fax_number": "051 -744 -7772",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "APEX서울",
+        "branch_code": "2915902",
+        "address_code": "07330",
+        "address": "서울특별시 영등포구 국제금융로8길 16 신영증권",
+        "call_number": "02 -2004-9000",
+        "fax_number": "02 -2004-9822",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "스마트리센터",
+        "branch_code": "2915805",
+        "address_code": "07330",
+        "address": "서울특별시 영등포구 국제금융로8길 16 신영증권",
+        "call_number": "02 -1588-8588",
+        "fax_number": "02 -2004-9299",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 결제업무팀",
+        "branch_code": "2915708",
+        "address_code": "150010",
+        "address": "서울 영등포구 여의도동 34-8",
+        "call_number": "02 -2004-9200",
+        "fax_number": "02 -2004-9666",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 광주",
+        "branch_code": "2917405",
+        "address_code": "503060",
+        "address": "광주시 남구 봉선동 111-4 삼환빌딩5층",
+        "call_number": "062 -251 -6000",
+        "fax_number": "02 -2004-9666",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 국민제휴",
+        "branch_code": "2915737",
+        "address_code": "150884",
+        "address": "서울 영등포구 여의도동 34-8",
+        "call_number": "02 -2004-9861",
+        "fax_number": "02 -2004-9888",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 대구",
+        "branch_code": "2918705",
+        "address_code": "704370",
+        "address": "대구시 달서구 상인동162-2 우리빌딩3층",
+        "call_number": "053 -587 -7007",
+        "fax_number": "02 -2004-9666",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 대전",
+        "branch_code": "2918802",
+        "address_code": "35233",
+        "address": "대전광역시 서구 대덕대로 226 명동프라자 4층(둔산동 1362)",
+        "call_number": "042 -483 -8100",
+        "fax_number": "02 -2004-9666",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 대치",
+        "branch_code": "2918006",
+        "address_code": "135280",
+        "address": "서울 강남구 대치동 500번지(그랑프리엔2층)",
+        "call_number": "02 -567 -0400",
+        "fax_number": "02 -2004-9666",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 데오스제휴",
+        "branch_code": "2915863",
+        "address_code": "150884",
+        "address": "서울 영등포구 여의도동 34-8",
+        "call_number": "02 -2004-9262",
+        "fax_number": "02 -2004-9109",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 명동",
+        "branch_code": "2916202",
+        "address_code": "100021",
+        "address": "서울 중구 명동1가 1-1 서울YWCA회관빌딩 3층",
+        "call_number": "02 -773 -7000",
+        "fax_number": "02 -2004-9887",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 반포",
+        "branch_code": "2916707",
+        "address_code": "137040",
+        "address": "서울시 서초구 반포동20-1반포자이프라자 3층",
+        "call_number": "02 -534 -5691",
+        "fax_number": "02 -2004-9666",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 서면",
+        "branch_code": "2918103",
+        "address_code": "614030",
+        "address": "부산시 부산진구 부전동 261-4 고려빌딩6층",
+        "call_number": "051 -808 -7471",
+        "fax_number": "051 -808 -7746",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 압구정",
+        "branch_code": "2916406",
+        "address_code": "135120",
+        "address": "서울 강남구 신사동636-7에이플러스빌딩2층",
+        "call_number": "02 -540 -3571",
+        "fax_number": "02 -2004-9666",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 영업부",
+        "branch_code": "2915601",
+        "address_code": "150010",
+        "address": "서울 영등포구 여의도동 34-8",
+        "call_number": "02 -2004-9200",
+        "fax_number": "02 -2004-9666",
+        "separate": "정상",
+        "bank_code": "291"
+    },
+    {
+        "bank_name": "신영증권",
+        "branch_name": "신영증권 해운대",
+        "branch_code": "2917803",
+        "address_code": "612020",
+        "address": "부산 해운대구 우동 1434-1 마리나센타 2층",
+        "call_number": "051 -753 -7878",
+        "fax_number": "02 -2004-9666",
+        "separate": "정상",
+        "bank_code": "291"
+    }
+]

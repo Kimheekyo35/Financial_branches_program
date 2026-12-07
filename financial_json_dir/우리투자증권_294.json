@@ -1,0 +1,134 @@
+[
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "foksc",
+        "branch_code": "2944009",
+        "address_code": "07332",
+        "address": "서울특별시 영등포구 의사당대로 143 11층",
+        "call_number": "02 -710 -2747",
+        "fax_number": "02 -710 -2790",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "fok부산",
+        "branch_code": "2945008",
+        "address_code": "07332",
+        "address": "서울특별시 영등포구 의사당대로 143 11층",
+        "call_number": "02 -710 -2747",
+        "fax_number": "02 -710 -2790",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "fok새마을",
+        "branch_code": "2943000",
+        "address_code": "07332",
+        "address": "서울특별시 영등포구 의사당대로 143 11층",
+        "call_number": "02 -710 -2747",
+        "fax_number": "02 -710 -2790",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "fok우리",
+        "branch_code": "2941002",
+        "address_code": "07332",
+        "address": "서울특별시 영등포구 의사당대로 143 11층",
+        "call_number": "02 -710 -2747",
+        "fax_number": "02 -710 -2790",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "fok우체국",
+        "branch_code": "2942001",
+        "address_code": "07332",
+        "address": "서울특별시 영등포구 의사당대로 143 11층",
+        "call_number": "02 -710 -2747",
+        "fax_number": "02 -710 -2790",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "강남",
+        "branch_code": "2940061",
+        "address_code": "06178",
+        "address": "서울특별시 강남구 테헤란로 504 (대치동) 504",
+        "call_number": "02 -560 -6600",
+        "fax_number": "070 -7007-0055",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "광주",
+        "branch_code": "2940087",
+        "address_code": "61481",
+        "address": "광주광역시 동구 금남로 182 (금남로5가) 182",
+        "call_number": "062 -221 -6600",
+        "fax_number": "070 -7007-8080",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "비대면",
+        "branch_code": "2940029",
+        "address_code": "07332",
+        "address": "서울특별시 영등포구 의사당대로 143 11층 펀드온라인코리아",
+        "call_number": "02 -710 -2747",
+        "fax_number": "02 -710 -2790",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "비대면(삼성P)",
+        "branch_code": "2940032",
+        "address_code": "07332",
+        "address": "서울특별시 영등포구 의사당대로 143 11층 펀드온라인코리아",
+        "call_number": "02 -710 -2747",
+        "fax_number": "02 -710 -2790",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "여의도금융센터",
+        "branch_code": "2940058",
+        "address_code": "07321",
+        "address": "서울특별시 영등포구 의사당대로 96 (여의도동) TP타워 20층",
+        "call_number": "02 -2000-6600",
+        "fax_number": "070 -7176-2000",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "영업부",
+        "branch_code": "2940016",
+        "address_code": "07332",
+        "address": "서울특별시 영등포구 의사당대로 143 11층 펀드온라인코리아",
+        "call_number": "02 -710 -2747",
+        "fax_number": "02 -710 -2790",
+        "separate": "정상",
+        "bank_code": "294"
+    },
+    {
+        "bank_name": "우리투자증권",
+        "branch_name": "우리은행(비대면)",
+        "branch_code": "2941109",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 (여의도동) 하이투자증권 3층",
+        "call_number": "02 -710 -2752",
+        "fax_number": "02 -710 -2710",
+        "separate": "정상",
+        "bank_code": "294"
+    }
+]

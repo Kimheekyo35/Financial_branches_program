@@ -1,0 +1,24 @@
+[
+    {
+        "bank_name": "중소벤처기업진흥공단",
+        "branch_name": "본사",
+        "branch_code": "4920021",
+        "address_code": "52851",
+        "address": "경상남도 진주시 동진로 430 (충무공동) 대출관리실",
+        "call_number": "055 -751 -9607",
+        "fax_number": "0505-047 -4414",
+        "separate": "정상",
+        "bank_code": "492"
+    },
+    {
+        "bank_name": "중소벤처기업진흥공단",
+        "branch_name": "성장융합금융처",
+        "branch_code": "4920018",
+        "address_code": "52851",
+        "address": "경상남도 진주시 동진로 430 (충무공동) 중소벤처기업진흥공단",
+        "call_number": "02 -3211-5603",
+        "fax_number": "0505-047 -4412",
+        "separate": "정상",
+        "bank_code": "492"
+    }
+]

@@ -1,0 +1,46 @@
+[
+    {
+        "bank_name": "유화증권",
+        "branch_name": "강남지점",
+        "branch_code": "2761224",
+        "address_code": "06054",
+        "address": "서울특별시 강남구 도산대로 318 (논현동) 8층, 803호",
+        "call_number": "02 -538 -3800",
+        "fax_number": "02 -538 -3071",
+        "separate": "정상",
+        "bank_code": "276"
+    },
+    {
+        "bank_name": "유화증권",
+        "branch_name": "본점 영업부",
+        "branch_code": "2761004",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 2층",
+        "call_number": "02 -3770-0101",
+        "fax_number": "02 -3770-0237",
+        "separate": "정상",
+        "bank_code": "276"
+    },
+    {
+        "bank_name": "유화증권",
+        "branch_name": "유화증권 콜센터",
+        "branch_code": "2760005",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 36 (여의도동) 4층",
+        "call_number": "02 -566 -5522",
+        "fax_number": "02 -3770-0235",
+        "separate": "정상",
+        "bank_code": "276"
+    },
+    {
+        "bank_name": "유화증권",
+        "branch_name": "을지로지점",
+        "branch_code": "2761114",
+        "address_code": "04543",
+        "address": "서울특별시 중구 을지로11길 15 (수표동) 6층, 608호",
+        "call_number": "02 -2278-5781",
+        "fax_number": "02 -2277-2879",
+        "separate": "정상",
+        "bank_code": "276"
+    }
+]

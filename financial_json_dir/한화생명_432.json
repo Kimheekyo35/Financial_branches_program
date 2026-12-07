@@ -1,0 +1,35 @@
+[
+    {
+        "bank_name": "한화생명",
+        "branch_name": "본사",
+        "branch_code": "4326308",
+        "address_code": "07345",
+        "address": "서울특별시 영등포구 63로 50 (여의도동) 37층 보험서비스팀",
+        "call_number": "02 -789 -8384",
+        "fax_number": "02 -789 -6983",
+        "separate": "정상",
+        "bank_code": "432"
+    },
+    {
+        "bank_name": "한화생명",
+        "branch_name": "융자Digital사업부",
+        "branch_code": "4320003",
+        "address_code": "07345",
+        "address": "서울특별시 영등포구 63로 50 (여의도동) 35F",
+        "call_number": "02 -789 -8931",
+        "fax_number": "02 -789 -7055",
+        "separate": "정상",
+        "bank_code": "432"
+    },
+    {
+        "bank_name": "한화생명",
+        "branch_name": "융자마케팅사업부",
+        "branch_code": "4320016",
+        "address_code": "07345",
+        "address": "서울특별시 영등포구 63로 50 (여의도동) 35F",
+        "call_number": "02 -789 -6781",
+        "fax_number": "02 -789 -7055",
+        "separate": "정상",
+        "bank_code": "432"
+    }
+]

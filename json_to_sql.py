@@ -18,7 +18,7 @@ conn = psycopg2.connect(
 rows = []
 
 with open(Path(__file__).parent/"financial_json_dir"/"all_jsonfile.json","r",encoding='utf-8') as line:
-    json_to_dict = json.load(line)
+Organization budget alerts could not be updated: Value error, email_subject_prefix can only contain alphanumeric characters, spaces, and the following special characters: ()+,-./_    json_to_dict = json.load(line)
     
     for data in json_to_dict:
         row = (

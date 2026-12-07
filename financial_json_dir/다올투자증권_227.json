@@ -1,0 +1,145 @@
+[
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "SC제일은행",
+        "branch_code": "2271057",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 11층",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2756",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "국민은행",
+        "branch_code": "2271015",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 11층",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2756",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "기업은행",
+        "branch_code": "2271060",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 11층",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2756",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "농협",
+        "branch_code": "2271044",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 11층",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2756",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "부산은행",
+        "branch_code": "2271086",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 11층",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2756",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "비대면",
+        "branch_code": "2271109",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 11층",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2756",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "비대면2",
+        "branch_code": "2271112",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 ktb빌딩 9층",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2756",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "비대면제휴2지점",
+        "branch_code": "2271196",
+        "address_code": "07328",
+        "address": "서울특별시 영등포구 여의나루로 60 60 포스트타워",
+        "call_number": "02 -1544-3100",
+        "fax_number": "02 -2184-2387",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "비대면제휴지점",
+        "branch_code": "2271206",
+        "address_code": "07328",
+        "address": "서울특별시 영등포구 여의나루로 60 포스트타워",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2387",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "신한은행",
+        "branch_code": "2271073",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 11층",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2756",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "영업부",
+        "branch_code": "2270016",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 6층",
+        "call_number": "02 -2184-2200",
+        "fax_number": "02 -2184-2570",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "우리은행",
+        "branch_code": "2271028",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 11층",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2756",
+        "separate": "정상",
+        "bank_code": "227"
+    },
+    {
+        "bank_name": "다올투자증권",
+        "branch_name": "하나은행",
+        "branch_code": "2271031",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 여의대로 66 11층",
+        "call_number": "02 -1588-3100",
+        "fax_number": "02 -2184-2756",
+        "separate": "정상",
+        "bank_code": "227"
+    }
+]

@@ -1,0 +1,46 @@
+[
+    {
+        "bank_name": "중국공상은행",
+        "branch_name": "건대지점",
+        "branch_code": "0621036",
+        "address_code": "143841",
+        "address": "서울특별시 광진구 아차산로 224 1층",
+        "call_number": "02 -3409-8900",
+        "fax_number": "02 -3409-9100",
+        "separate": "정상",
+        "bank_code": "062"
+    },
+    {
+        "bank_name": "중국공상은행",
+        "branch_name": "대림지점",
+        "branch_code": "0621023",
+        "address_code": "150814",
+        "address": "서울특별시 영등포구 도림로 160 타워오피스텔 1층",
+        "call_number": "02 -836 -6815",
+        "fax_number": "02 -832 -8887",
+        "separate": "정상",
+        "bank_code": "062"
+    },
+    {
+        "bank_name": "중국공상은행",
+        "branch_name": "부산지점",
+        "branch_code": "0621010",
+        "address_code": "601728",
+        "address": "부산광역시 동구 중앙대로 184 삼성화재빌딩 1층",
+        "call_number": "051 -463 -8788",
+        "fax_number": "051 -463 -6880",
+        "separate": "정상",
+        "bank_code": "062"
+    },
+    {
+        "bank_name": "중국공상은행",
+        "branch_name": "서울지점",
+        "branch_code": "0621007",
+        "address_code": "04514",
+        "address": "서울특별시 중구 세종대로 73 태평로빌딩 1, 16, 18층",
+        "call_number": "02 -755 -5688",
+        "fax_number": "02 -756 -3127",
+        "separate": "정상",
+        "bank_code": "062"
+    }
+]

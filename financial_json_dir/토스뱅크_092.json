@@ -1,0 +1,68 @@
+[
+    {
+        "bank_name": "토스뱅크",
+        "branch_name": "IT본부",
+        "branch_code": "0924005",
+        "address_code": "06133",
+        "address": "서울특별시 강남구 테헤란로 131 13층 토스뱅크",
+        "call_number": "1661-7654",
+        "fax_number": "02 -2088-5821",
+        "separate": "정상",
+        "bank_code": "092"
+    },
+    {
+        "bank_name": "토스뱅크",
+        "branch_name": "영업부",
+        "branch_code": "0921008",
+        "address_code": "06133",
+        "address": "서울특별시 강남구 테헤란로 131 13층 토스뱅크",
+        "call_number": "1661-7654",
+        "fax_number": "02 -2088-5821",
+        "separate": "정상",
+        "bank_code": "092"
+    },
+    {
+        "bank_name": "토스뱅크",
+        "branch_name": "외환사업부",
+        "branch_code": "0927002",
+        "address_code": "06133",
+        "address": "서울특별시 강남구 테헤란로 131 (역삼동) 13층 토스뱅크",
+        "call_number": "02 -1661-7654",
+        "fax_number": "02 -2088-5821",
+        "separate": "정상",
+        "bank_code": "092"
+    },
+    {
+        "bank_name": "토스뱅크",
+        "branch_name": "자금부",
+        "branch_code": "0925004",
+        "address_code": "06133",
+        "address": "서울특별시 강남구 테헤란로 131 13층 토스뱅크",
+        "call_number": "1661-7654",
+        "fax_number": "02 -2088-5821",
+        "separate": "정상",
+        "bank_code": "092"
+    },
+    {
+        "bank_name": "토스뱅크",
+        "branch_name": "함께대출경남",
+        "branch_code": "0926029",
+        "address_code": "06133",
+        "address": "서울특별시 강남구 테헤란로 131 (역삼동) 13층 토스뱅크",
+        "call_number": "1661-7654",
+        "fax_number": "02 -2088-5821",
+        "separate": "정상",
+        "bank_code": "092"
+    },
+    {
+        "bank_name": "토스뱅크",
+        "branch_name": "함께대출광주",
+        "branch_code": "0926016",
+        "address_code": "06133",
+        "address": "서울특별시 강남구 테헤란로 131 (역삼동) 13층 토스뱅크",
+        "call_number": "1661-7654",
+        "fax_number": "02 -2088-5821",
+        "separate": "정상",
+        "bank_code": "092"
+    }
+]

@@ -1,0 +1,24 @@
+[
+    {
+        "bank_name": "카카오페이증권",
+        "branch_name": "디지털지점",
+        "branch_code": "2882006",
+        "address_code": "13529",
+        "address": "경기도 성남시 분당구 판교역로 166 B동 8층(백현동, 카카오판교아지트)",
+        "call_number": "02 -3671-4959",
+        "fax_number": "031 -620 -4894",
+        "separate": "정상",
+        "bank_code": "288"
+    },
+    {
+        "bank_name": "카카오페이증권",
+        "branch_name": "모바일지점",
+        "branch_code": "2881007",
+        "address_code": "07320",
+        "address": "서울특별시 영등포구 여의대로 24(FKI타워) 22층 카카오페이증권",
+        "call_number": "1600-8515",
+        "fax_number": "02 -2055-4420",
+        "separate": "정상",
+        "bank_code": "288"
+    }
+]

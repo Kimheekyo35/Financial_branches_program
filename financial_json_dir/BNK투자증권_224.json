@@ -1,0 +1,112 @@
+[
+    {
+        "bank_name": "BNK투자증권",
+        "branch_name": "경남영업부",
+        "branch_code": "2240059",
+        "address_code": "51316",
+        "address": "경상남도 창원시 마산회원구 3·15대로 642 BNK경남은행본점 1층",
+        "call_number": "055 -290 -7100",
+        "fax_number": "055 -290 -7109",
+        "separate": "정상",
+        "bank_code": "224"
+    },
+    {
+        "bank_name": "BNK투자증권",
+        "branch_name": "경남은행",
+        "branch_code": "2241100",
+        "address_code": "47256",
+        "address": "부산광역시 부산진구 새싹로 1 부산은행부전동지점 3.4층",
+        "call_number": "1577-2601",
+        "fax_number": "051 -669 -8031",
+        "separate": "정상",
+        "bank_code": "224"
+    },
+    {
+        "bank_name": "BNK투자증권",
+        "branch_name": "부산은행",
+        "branch_code": "2241003",
+        "address_code": "47256",
+        "address": "부산광역시 부산진구 새싹로 1 부산은행부전동지점3.4층",
+        "call_number": "1577-2601",
+        "fax_number": "051 -669 -8031",
+        "separate": "정상",
+        "bank_code": "224"
+    },
+    {
+        "bank_name": "BNK투자증권",
+        "branch_name": "부산은행모바일뱅킹",
+        "branch_code": "2242109",
+        "address_code": "47256",
+        "address": "부산광역시 부산진구 새싹로 1 부산은행부전동지점 3.4층",
+        "call_number": "02 -1577-2607",
+        "fax_number": "051 -669 -8031",
+        "separate": "정상",
+        "bank_code": "224"
+    },
+    {
+        "bank_name": "BNK투자증권",
+        "branch_name": "서울영업부",
+        "branch_code": "2240020",
+        "address_code": "07325",
+        "address": "서울특별시 영등포구 국제금융로2길 24 삼성증권여의도빌딩 6층",
+        "call_number": "02 -3215-1500",
+        "fax_number": "02 -2071-7609",
+        "separate": "정상",
+        "bank_code": "224"
+    },
+    {
+        "bank_name": "BNK투자증권",
+        "branch_name": "썸뱅크",
+        "branch_code": "2242002",
+        "address_code": "47256",
+        "address": "부산광역시 부산진구 새싹로 1 부산은행부전동지점 3.4층",
+        "call_number": "1577-2601",
+        "fax_number": "051 -669 -8031",
+        "separate": "정상",
+        "bank_code": "224"
+    },
+    {
+        "bank_name": "BNK투자증권",
+        "branch_name": "영업부",
+        "branch_code": "2240017",
+        "address_code": "47256",
+        "address": "부산광역시 부산진구 새싹로 1 부산은행부전동지점3층",
+        "call_number": "051 -669 -8080",
+        "fax_number": "051 -669 -8099",
+        "separate": "정상",
+        "bank_code": "224"
+    },
+    {
+        "bank_name": "BNK투자증권",
+        "branch_name": "울산영업부",
+        "branch_code": "2240062",
+        "address_code": "44690",
+        "address": "울산광역시 남구 중앙로 202 BNK경남은행 울산영업부1층",
+        "call_number": "052 -210 -6900",
+        "fax_number": "052 -271 -6111",
+        "separate": "정상",
+        "bank_code": "224"
+    },
+    {
+        "bank_name": "BNK투자증권",
+        "branch_name": "증권스마트",
+        "branch_code": "2242400",
+        "address_code": "47256",
+        "address": "부산광역시 부산진구 새싹로 1 부산은행부전동지점 3.4층",
+        "call_number": "1577-2601",
+        "fax_number": "051 -669 -8031",
+        "separate": "정상",
+        "bank_code": "224"
+    },
+    {
+        "bank_name": "BNK투자증권",
+        "branch_name": "투유뱅크",
+        "branch_code": "2242206",
+        "address_code": "47256",
+        "address": "부산광역시 부산진구 새싹로 1 부산은행부전동지점3.4층",
+        "call_number": "1577-2601",
+        "fax_number": "051 -669 -8031",
+        "separate": "정상",
+        "bank_code": "224"
+    }
+]

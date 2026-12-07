@@ -1,0 +1,13 @@
+[
+    {
+        "bank_name": "BOA",
+        "branch_name": "서울(지)",
+        "branch_code": "0600015",
+        "address_code": "100768",
+        "address": "BANK OF AMERICA",
+        "call_number": "02 -788 -1400",
+        "fax_number": "02 -788 -1699",
+        "separate": "정상",
+        "bank_code": "060"
+    }
+]

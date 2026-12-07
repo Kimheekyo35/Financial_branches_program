@@ -1,0 +1,35 @@
+[
+    {
+        "bank_name": "넥스트증권",
+        "branch_name": "내방(창구)",
+        "branch_code": "2770011",
+        "address_code": "07326",
+        "address": "서울특별시 영등포구 국제금융로 10 (여의도동) 서울국제금융센터 3IFC 15층",
+        "call_number": "02 -788 -7061",
+        "fax_number": "02 -788 -7060",
+        "separate": "정상",
+        "bank_code": "277"
+    },
+    {
+        "bank_name": "넥스트증권",
+        "branch_name": "비대면",
+        "branch_code": "2770037",
+        "address_code": "07326",
+        "address": "서울특별시 영등포구 국제금융로 10 (여의도동) 서울국제금융센터 3IFC 15층",
+        "call_number": "02 -788 -7061",
+        "fax_number": "02 -788 -7060",
+        "separate": "정상",
+        "bank_code": "277"
+    },
+    {
+        "bank_name": "넥스트증권",
+        "branch_name": "유선(고객센터)",
+        "branch_code": "2770024",
+        "address_code": "07326",
+        "address": "서울특별시 영등포구 국제금융로 10 (여의도동) 서울국제금융센터 3IFC 15층",
+        "call_number": "02 -788 -7061",
+        "fax_number": "02 -788 -7060",
+        "separate": "정상",
+        "bank_code": "277"
+    }
+]

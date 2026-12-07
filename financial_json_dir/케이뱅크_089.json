@@ -1,0 +1,46 @@
+[
+    {
+        "bank_name": "케이뱅크",
+        "branch_name": "Operation팀",
+        "branch_code": "0892001",
+        "address_code": "03742",
+        "address": "서울특별시 중구 을지로 158 삼풍넥서스 8층 Operation팀",
+        "call_number": "02 -3210-7389",
+        "fax_number": "02 -3778-9476",
+        "separate": "정상",
+        "bank_code": "089"
+    },
+    {
+        "bank_name": "케이뱅크",
+        "branch_name": "공동대출점",
+        "branch_code": "0896007",
+        "address_code": "04548",
+        "address": "서울특별시 중구 을지로 170 (을지로4가) 동관 6층",
+        "call_number": "02 -1522-1000",
+        "fax_number": "02 -739 -6033",
+        "separate": "정상",
+        "bank_code": "089"
+    },
+    {
+        "bank_name": "케이뱅크",
+        "branch_name": "인터넷점",
+        "branch_code": "0891002",
+        "address_code": "03142",
+        "address": "서울특별시 중구 을지로 170 동관 6층",
+        "call_number": "02 -1522-1000",
+        "fax_number": "02 -739 -6033",
+        "separate": "정상",
+        "bank_code": "089"
+    },
+    {
+        "bank_name": "케이뱅크",
+        "branch_name": "자금팀",
+        "branch_code": "0893000",
+        "address_code": "03142",
+        "address": "서울특별시 중구 을지로 170 동관 6층",
+        "call_number": "02 -3210-7362",
+        "fax_number": "02 -739 -6033",
+        "separate": "정상",
+        "bank_code": "089"
+    }
+]

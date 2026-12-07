@@ -1,0 +1,13 @@
+[
+    {
+        "bank_name": "대화은행",
+        "branch_name": "서울지점",
+        "branch_code": "0655552",
+        "address_code": "100768",
+        "address": "서울특별시 중구 세종대로 136 서울파이낸스센터 4층",
+        "call_number": "02 -739 -6916",
+        "fax_number": "02 -730 -9570",
+        "separate": "정상",
+        "bank_code": "065"
+    }
+]

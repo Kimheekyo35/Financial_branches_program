@@ -1,0 +1,123 @@
+[
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "IBK기업은행",
+        "branch_code": "2921080",
+        "address_code": "150949",
+        "address": "서울 영등포구 여의도동 한진해운빌딩 16층 LIG투자증권 온라인사업팀",
+        "call_number": "02 -6923-7126",
+        "fax_number": "02 -6923-7989",
+        "separate": "정상",
+        "bank_code": "292"
+    },
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "SC제일은행",
+        "branch_code": "2921077",
+        "address_code": "150949",
+        "address": "서울 영등포구 여의도동 한진해운빌딩 16층",
+        "call_number": "02 -6923-7120",
+        "fax_number": "02 -6923-7989",
+        "separate": "정상",
+        "bank_code": "292"
+    },
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "새마을금고",
+        "branch_code": "2921051",
+        "address_code": "150949",
+        "address": "서울 영등포구 여의도동 한진해운빌딩 16층 온라인사업팀",
+        "call_number": "02 -6923-7126",
+        "fax_number": "02 -6923-7989",
+        "separate": "정상",
+        "bank_code": "292"
+    },
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "영업부",
+        "branch_code": "2920010",
+        "address_code": "150878",
+        "address": "서울 영등포구 여의도동 25-11 한진해운빌딩3층",
+        "call_number": "02 -2070-3181",
+        "fax_number": "02 -6923-7993",
+        "separate": "정상",
+        "bank_code": "292"
+    },
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "온라인지점",
+        "branch_code": "2922005",
+        "address_code": "07327",
+        "address": "서울특별시 영등포구 국제금융로2길 25 16층 LIG투자증권",
+        "call_number": "02 -1544-7600",
+        "fax_number": "02 -6923-7989",
+        "separate": "정상",
+        "bank_code": "292"
+    },
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "외환은행지점",
+        "branch_code": "2921064",
+        "address_code": "150949",
+        "address": "서울 영등포구 여의도동 한진해운빌딩 16층 LIG투자증권",
+        "call_number": "02 -6923-7126",
+        "fax_number": "02 -6923-7989",
+        "separate": "정상",
+        "bank_code": "292"
+    },
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "인터넷",
+        "branch_code": "2921006",
+        "address_code": "150878",
+        "address": "서울 영등포구 여의도동 25-11 한진해운빌딩 19층",
+        "call_number": "02 -6923-7123",
+        "fax_number": "02 -6923-7989",
+        "separate": "정상",
+        "bank_code": "292"
+    },
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "인터넷(국민)",
+        "branch_code": "2921048",
+        "address_code": "150878",
+        "address": "서울 영등포구 여의도동 25-11 한진해운빌딩 16층",
+        "call_number": "02 -6923-7123",
+        "fax_number": "02 -6923-7989",
+        "separate": "정상",
+        "bank_code": "292"
+    },
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "인터넷(농협)",
+        "branch_code": "2921019",
+        "address_code": "150878",
+        "address": "서울 영등포구 여의도동 25-11 한진해운빌딩 16층",
+        "call_number": "02 -6923-7123",
+        "fax_number": "02 -6923-7989",
+        "separate": "정상",
+        "bank_code": "292"
+    },
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "인터넷(신한)",
+        "branch_code": "2921022",
+        "address_code": "150878",
+        "address": "서울 영등포구 여의도동 25-11 한진해운빌딩 16층",
+        "call_number": "02 -6923-7123",
+        "fax_number": "02 -6923-7989",
+        "separate": "정상",
+        "bank_code": "292"
+    },
+    {
+        "bank_name": "케이프투자증권",
+        "branch_name": "인터넷(하나)",
+        "branch_code": "2921035",
+        "address_code": "150878",
+        "address": "서울 영등포구 여의도동 25-11 한진해운빌딩 16층",
+        "call_number": "02 -6923-7123",
+        "fax_number": "02 -6923-7989",
+        "separate": "정상",
+        "bank_code": "292"
+    }
+]

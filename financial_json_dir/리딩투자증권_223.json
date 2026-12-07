@@ -1,0 +1,68 @@
+[
+    {
+        "bank_name": "리딩투자증권",
+        "branch_name": "PODO",
+        "branch_code": "2230069",
+        "address_code": "07335",
+        "address": "서울특별시 영등포구 여의대로 108 (여의도동) 44층(파크원tower2)",
+        "call_number": "02 -1544-7004",
+        "fax_number": "02 -2009-7374",
+        "separate": "정상",
+        "bank_code": "223"
+    },
+    {
+        "bank_name": "리딩투자증권",
+        "branch_name": "국민은행",
+        "branch_code": "2230027",
+        "address_code": "07335",
+        "address": "서울특별시 영등포구 여의대로 108 (여의도동) 44층(파크원tower2)",
+        "call_number": "02 -1544-7004",
+        "fax_number": "02 -2009-7374",
+        "separate": "정상",
+        "bank_code": "223"
+    },
+    {
+        "bank_name": "리딩투자증권",
+        "branch_name": "국민은행(외화)",
+        "branch_code": "2230043",
+        "address_code": "07335",
+        "address": "서울특별시 영등포구 여의대로 108 (여의도동) 44층(파크원tower2)",
+        "call_number": "02 -1544-7004",
+        "fax_number": "02 -2009-7374",
+        "separate": "정상",
+        "bank_code": "223"
+    },
+    {
+        "bank_name": "리딩투자증권",
+        "branch_name": "영업부",
+        "branch_code": "2230014",
+        "address_code": "07335",
+        "address": "서울특별시 영등포구 여의대로 108 (여의도동) 44층(파크원tower2)",
+        "call_number": "02 -1544-7004",
+        "fax_number": "02 -2009-7374",
+        "separate": "정상",
+        "bank_code": "223"
+    },
+    {
+        "bank_name": "리딩투자증권",
+        "branch_name": "우리은행",
+        "branch_code": "2230030",
+        "address_code": "07335",
+        "address": "서울특별시 영등포구 여의대로 108 (여의도동) 44층(파크원tower2)",
+        "call_number": "02 -1544-7004",
+        "fax_number": "02 -2009-7374",
+        "separate": "정상",
+        "bank_code": "223"
+    },
+    {
+        "bank_name": "리딩투자증권",
+        "branch_name": "하나은행",
+        "branch_code": "2230056",
+        "address_code": "07335",
+        "address": "서울특별시 영등포구 여의대로 108 (여의도동) 44층(파크원tower2)",
+        "call_number": "02 -1544-7004",
+        "fax_number": "02 -2009-7374",
+        "separate": "정상",
+        "bank_code": "223"
+    }
+]
