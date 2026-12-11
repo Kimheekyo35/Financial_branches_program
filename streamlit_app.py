@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from difflib import SequenceMatcher
 from html import escape
 from io import StringIO
+from pathlib import Path
 
 import logging
 import streamlit as st
@@ -16,11 +17,13 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# 페이지 이름 (복붙했을 때 나오는 이름)
+ey_logo = str(Path(__file__).with_name("assets") / "ey-logo.svg")
 st.set_page_config(
     page_title="금융거래조회서 주소 검증",
-    layout="wide"
+    page_icon=ey_logo,
+    layout="wide",
 )
+st.logo(ey_logo, size="large")
 
 # 1. 화면 설정·문구·디자인
 input_columns = ["금융기관명", "주소"]
@@ -127,20 +130,16 @@ css = """
     align-items: center;
     gap: 20px;
 }
-.brand-ey {
-    color: #ffffff;
-    font-size: 20px;
-    font-weight: 800;
-    line-height: 1;
-    border-top: 5px solid #ffe600;
-    padding-top: 9px;
-}
 .brand-name {
     font-size: 15px;
     font-weight: 600;
 }
 
 /* 3. 입력·결과 영역 */
+.st-key-pasted_text label p {
+    color: #000;
+    font-weight: 700;
+}
 [data-testid="stVerticalBlockBorderWrapper"] {
     border-radius: 20px;
 }
@@ -370,10 +369,6 @@ div[class*="st-key-ai_result_"] {
 </style>
 """
 
-st.set_page_config(
-    page_title=text["title"],
-    layout="wide",
-)
 st.markdown(css, unsafe_allow_html=True)
 
 # 2. 입력 데이터 처리
@@ -419,7 +414,6 @@ st.markdown(
     <div class="brand-banner">
         <div class="brand-content">
             <div class="brand-left">
-                <div class="brand-ey">EY</div>
                 <div class="brand-name">한영회계법인 CoE_ADC</div>
             </div>
             <div class="brand-title">{escape(text["title"])}</div>
